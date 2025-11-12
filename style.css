@@ -1,0 +1,85 @@
+:root {
+  --primary-color: #e95a08;
+  --text-color: rgba(0, 0, 0, 50%);
+
+  /* Font Family */
+  --ff-01: "Inter", sans-serif;
+  --ff-02: "Noto Serif", serif;
+
+  /* Font Size */
+  --fs-12: 0.75rem; /* 12px */
+  --fs-14: 0.875rem; /* 14px */
+  --fs-16: 1rem; /* 16px */
+  --fs-18: 1.125rem; /* 18px */
+  --fs-20: 1.25rem; /* 20px */
+  --fs-24: 1.5rem; /* 24px */
+  --fs-28: 1.75rem; /* 28px */
+  --fs-32: 2rem; /* 32px */
+  --fs-40: 2.5rem; /* 40px */
+  --fs-48: 3rem; /* 48px */
+  --fs-56: 3.5rem; /* 56px */
+  --fs-64: 4rem; /* 64px */
+  --fs-72: 4.5rem; /* 72px */
+}
+
+/* Common, Reset */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+html,
+body {
+  font-family: var(--ff-01);
+}
+
+header,
+main,
+footer {
+  max-width: 1140px;
+  padding: 0 10px;
+  margin: 0 auto;
+}
+
+img {
+  height: 100%;
+  width: 100%;
+}
+
+/* Navbar Section */
+header > nav {
+  padding: 20px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header > nav > div > ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  font-size: var(--fs-18);
+}
+
+.nav-section > ul > li > a {
+  color: var(--text-color);
+}
+
+.nav-section {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.nav-section > button {
+  border: none;
+  background-color: transparent;
+  font-size: var(--fs-18);
+  padding-top: 3px;
+}
